@@ -59,3 +59,4 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 h1,h2{text-wrap:balance}.crop:has([src$="next-2.webp"]){display:flex;align-items:flex-end;padding-bottom:28px}
 .crop img[src$="next-2.webp"]{margin-block:0}
+.end h2.yt{margin-top:48px}
