@@ -2,20 +2,61 @@
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Plenula</title>
-<meta name="claude:search" content="iPhoneアプリを紹介するPlenulaの総合サイト。3つのアプリの色の面に実際の画面が並び、押すとアプリ別の紹介ページへ進む。お知らせと問い合わせ先もある。アプリスタジオのポートフォリオ。">
-<meta name="description" content="旅行の予定、写真の整理、猫の手帳。PlenulaのiPhoneアプリを紹介します。">
-<meta property="og:title" content="Plenula"><meta property="og:description" content="旅行の予定、写真の整理、猫の手帳。PlenulaのiPhoneアプリを紹介します。">
+<meta name="claude:search" content="iPhoneアプリとゲームを紹介するPlenulaの総合サイト。アプリ3つとゲーム1つの色の面に画面が並び、時間で横へ流れる。押すと紹介ページへ進む。お知らせと問い合わせ先もある。アプリスタジオのポートフォリオ。">
+<meta name="description" content="旅行の予定、写真の整理、猫の手帳。PlenulaのiPhoneアプリとゲームを紹介します。">
+<meta property="og:title" content="Plenula"><meta property="og:description" content="旅行の予定、写真の整理、猫の手帳。PlenulaのiPhoneアプリとゲームを紹介します。">
 <link rel="canonical" href="https://plenula.com/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
-<link rel="stylesheet" href="site.css"></head><body>
-<header><div class="in"><a href="#top">Plenula</a><nav aria-label="サイト内"><a href="#apps">アプリ</a><a href="#news">お知らせ</a><a href="#contact">お問い合わせ</a></nav></div></header>
-<main id="top"><div class="in top"><h1>Plenula</h1><p>旅行の予定、写真の整理、猫の手帳。<br>iPhoneアプリを作っています。</p></div>
-<div class="trio"><a href="tsuginani/" style="background:#ffd83a">次何？！<img class="phone" src="img/next-1.webp" width="640" height="1385" alt="次何？！の画面"></a><a href="oniswipe/" style="background:#e4dbc9">鬼スワイプ<img class="phone" src="img/oni-1.webp" width="640" height="1385" alt="鬼スワイプの画面"></a><a href="michineko/" style="background:#ff6a13">みちねこ<img class="phone" src="img/neko-1.webp" width="640" height="1385" alt="みちねこの画面"></a></div>
+<link rel="stylesheet" href="site.css"><style>
+#games{padding-top:clamp(40px,6vw,76px)}
+@media(max-width:400px){header nav{gap:11px;font-size:14px}}
+.flow{position:relative;overflow:hidden;height:clamp(290px,52vw,600px);touch-action:pan-y;container-type:inline-size;--n:3}
+.row{display:flex;height:100%;width:max-content;will-change:transform}
+.row a{flex:none;width:calc(100cqw/var(--n));height:100%;overflow:hidden;text-decoration:none;text-align:center;font-weight:900;font-size:clamp(17px,2.4vw,28px);line-height:1.2;padding-top:clamp(16px,2.6vw,34px);color:#191614;user-select:none;-webkit-user-drag:none}
+.row a:focus-visible{outline-offset:-6px}.row img{width:min(76%,330px);margin:clamp(14px,2.4vw,30px) auto 0;will-change:transform}
+.flow button{position:absolute;right:0;bottom:10px;width:44px;height:44px;border:0;background:none;cursor:pointer;display:grid;place-items:center;opacity:.55}.flow button:hover{opacity:1}
+.flow i{width:10px;height:13px;border:solid #191614;border-width:0 3px}.flow.stop i{border-width:7px 0 7px 12px;border-color:transparent transparent transparent #191614;height:0;width:0}
+@media(max-width:700px){.flow{--n:1.72;height:112vw}.row img{width:76%}}
+</style></head><body>
+<header><div class="in"><a href="#top">Plenula</a><nav aria-label="サイト内"><a href="#apps">アプリ</a><a href="#games">ゲーム</a><a href="#news">お知らせ</a><a href="#contact">お問い合わせ</a></nav></div></header>
+<main id="top"><div class="in top"><h1>Plenula</h1><p>旅行の予定、写真の整理、猫の手帳。<br>iPhoneアプリとゲームを作っています。</p></div>
+<div class="flow"><div class="row"><a href="tsuginani/" style="background:#ffd83a">次何？！<img class="phone" src="img/next-1.webp" width="640" height="1385" alt="次何？！の画面" draggable="false"></a><a href="oniswipe/" style="background:#e4dbc9">鬼スワイプ<img class="phone" src="img/oni-1.webp" width="640" height="1385" alt="鬼スワイプの画面" draggable="false"></a><a href="michineko/" style="background:#ff6a13">みちねこ<img class="phone" src="img/neko-1.webp" width="640" height="1385" alt="みちねこの画面" draggable="false"></a><a href="ato-ippon/" style="background:#7fa9cf">あと1本<img class="phone" src="img/ato-1.jpg" width="640" height="1385" alt="あと1本の画面" draggable="false"></a></div><button aria-label="動きを止める"><i></i></button></div>
 <section class="in list" id="apps"><h2>アプリ</h2><a href="tsuginani/"><img src="img/next-icon.webp" width="192" height="192" alt=""><b>次何？！</b><span>旅行の予定を、ひとつの流れで。</span><i>くわしく見る</i></a><a href="oniswipe/"><img src="img/oni-icon.webp" width="192" height="192" alt=""><b>鬼スワイプ</b><span>撮りすぎた写真を、スワイプで片付け。</span><i>くわしく見る</i></a><a href="michineko/"><img src="img/neko-icon.webp" width="192" height="192" alt=""><b>みちねこ</b><span>散歩で出会った猫を、一匹ずつ残す手帳。</span><i>くわしく見る</i></a></section>
+<section class="in list" id="games"><h2>ゲーム</h2><a href="ato-ippon/"><img src="img/ato-icon.jpg" width="192" height="192" alt=""><b>あと1本</b><span>夕暮れの湖で、丸太遊びに没頭する。</span><i>くわしく見る</i></a></section>
 <div class="in end"><section id="news"><h2>お知らせ</h2><ul>
 <li><time datetime="2026-12-15">2026.12.15</time><span>次何？！ 1.0.4　ロック画面のカードから、予定を15分ずらせるようになりました。</span></li>
 <li><time datetime="2026-12-15">2026.12.15</time><span>鬼スワイプ 1.2.7　期間を変えたあと、カードが反応しないことがある問題を直しました。</span></li>
 <li><time datetime="2026-12-06">2026.12.06</time><span>次何？！をリリースしました。</span></li>
 <li><time datetime="2026-11-15">2026.11.15</time><span>みちねこ 2.1.3　出会った猫の数が、手帳の上に出るようになりました。</span></li></ul></section>
 <section id="contact"><h2>お問い合わせ</h2><p>不具合やご要望は、アプリごとの窓口へお送りください。</p><dl><dt>次何？！</dt><dd><a href="mailto:tsuginani@plenula.com">tsuginani@plenula.com</a></dd><dt>鬼スワイプ</dt><dd><a href="mailto:oniswipe@plenula.com">oniswipe@plenula.com</a></dd><dt>みちねこ</dt><dd><a href="mailto:michineko@plenula.com">michineko@plenula.com</a></dd></dl><h2 class="yt">動画</h2><p>iPhoneアプリの使い方を、短い動画で紹介しています。</p><dl><dt>YouTube</dt><dd><a href="https://www.youtube.com/@yoshi_iphone_apps">よし iPhoneの便利アプリ</a></dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/yoshi_zazen/">@yoshi_zazen</a></dd></dl></section></div></main>
-<footer><div class="in"><a href="https://www.youtube.com/@yoshi_iphone_apps">YouTube</a><a href="https://www.instagram.com/yoshi_zazen/">Instagram</a>© 2026 Plenula</div></footer></body></html>
+<footer><div class="in"><a href="https://www.youtube.com/@yoshi_iphone_apps">YouTube</a><a href="https://www.instagram.com/yoshi_zazen/">Instagram</a>© 2026 Plenula</div></footer><script>{
+// 3つ（スマホは2つ弱）見えている並びを、少し止まっては1枚ずつ横へ流す。終わりまで行くと、つなぎ目なしで初めに戻る
+const flow = document.querySelector('.flow'), row = flow.querySelector('.row'), btn = flow.querySelector('button'), N = row.children.length;
+const REST = 2600, GLIDE = 1700;                                   // 止まっている時間、流れる時間（ミリ秒）
+for (let k = 0; k < 2; k++) for (const a of [...row.children].slice(0, N)) { const c = a.cloneNode(true); c.tabIndex = -1; c.setAttribute('aria-hidden', 'true'); row.append(c); }
+const phones = [...row.querySelectorAll('img')], ease = t => t < .5 ? 16 * t ** 5 : 1 - (2 - 2 * t) ** 5 / 2;
+let pos = 0, from = 0, to = 0, t0 = 0, rest = performance.now() + REST, lag = 0, last = 0, drag = null, moved = 0, off = matchMedia('(prefers-reduced-motion: reduce)').matches, hold = false;
+const go = (p, now) => { from = pos; to = p; t0 = now; };
+flow.classList.toggle('stop', off);
+requestAnimationFrame(function tick(now) {
+  const w = row.children[0].getBoundingClientRect().width, before = pos;
+  if (!drag) {
+    if (t0) { const k = Math.min(1, (now - t0) / GLIDE); pos = from + (to - from) * ease(k); if (k === 1) { t0 = 0; rest = now + REST; } }
+    else if (off || hold || document.hidden) rest = Math.max(rest, now + REST / 2);
+    else if (now > rest) go(Math.round(pos) + 1, now);
+  }
+  const dt = Math.min(50, now - last) / 16.7 || 1; last = now;
+  lag += ((pos - before) * w / dt * 2.2 - lag) * (1 - .88 ** dt);   // 動いている間、スマホは色の面より少し遅れてついてくる
+  const m = ((pos % N) + N) % N;
+  row.style.transform = `translate3d(${-m * w}px,0,0)`; for (const p of phones) p.style.transform = `translate3d(${lag.toFixed(2)}px,0,0)`;
+  requestAnimationFrame(tick);
+});
+btn.onclick = () => { off = !off; flow.classList.toggle('stop', off); btn.setAttribute('aria-label', off ? '動かす' : '動きを止める'); rest = performance.now() + 300; };
+flow.onpointerenter = e => { if (e.pointerType === 'mouse') hold = true; }; flow.onpointerleave = () => hold = false;
+row.addEventListener('focusin', e => { hold = true; const i = [...row.children].indexOf(e.target); if (i >= 0 && e.target.matches(':focus-visible')) { flow.scrollLeft = 0; go(i, performance.now()); } }); row.addEventListener('focusout', () => hold = false);
+// 指やマウスで横へ引いても動く
+flow.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; drag = { x: e.clientX, p: pos, v: 0, lx: e.clientX }; moved = 0; t0 = 0; });
+addEventListener('pointermove', e => { if (!drag) return; const w = row.children[0].getBoundingClientRect().width; moved = Math.max(moved, Math.abs(e.clientX - drag.x)); drag.v = e.clientX - drag.lx; drag.lx = e.clientX; pos = drag.p - (e.clientX - drag.x) / w; });
+const up = () => { if (!drag) return; const v = drag.v; drag = null; if (moved > 6) go(Math.abs(v) > 3 ? (v < 0 ? Math.ceil(pos) : Math.floor(pos)) : Math.round(pos), performance.now() - GLIDE * .42); else if (pos !== Math.round(pos)) go(Math.round(pos), performance.now()); };
+addEventListener('pointerup', up); addEventListener('pointercancel', up); row.addEventListener('click', e => { if (moved > 6) e.preventDefault(); }, true);
+}</script></body></html>
